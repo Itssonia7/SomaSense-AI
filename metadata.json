@@ -1,0 +1,7 @@
+{
+  "name": "SomaSense AI",
+  "description": "A high-end, futuristic Mind-Body Wellness Web App that maps emotional states to physiological sensations using an interactive anatomical interface and AI-driven insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
